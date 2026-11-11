@@ -1,0 +1,11 @@
+.env
+.venv
+__pycache__/
+*.pyc
+*.pyo
+htmlcov/
+.coverage
+*.egg-info/
+dist/
+build/
+test-results.xml

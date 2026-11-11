@@ -1,0 +1,22 @@
+hotkey: "ctrl+alt+space"
+
+chain:
+  - name: gemini-flash
+    type: gemini
+    model: gemini-2.5-flash
+    vision: true
+  - name: gemini-flash-lite
+    type: gemini
+    model: gemini-2.5-flash-lite-preview-06-17
+    vision: true
+  - name: ollama-local
+    type: ollama
+    model: qwen2.5:7b-instruct-q4_K_M
+    host: http://localhost:11434
+    vision: false
+
+cooldown_seconds: 60
+rate_limit_cooldown_seconds: 900
+history_turns: 6
+overlay_seconds: 6
+stt_model: small
